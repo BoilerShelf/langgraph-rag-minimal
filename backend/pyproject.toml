@@ -1,0 +1,41 @@
+[project]
+name = "langgraph-rag-minimal-backend"
+version = "0.1.0"
+description = "A self-correcting RAG loop in LangGraph on FastAPI and Qdrant."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic-settings",
+    "langgraph",
+    "langchain",
+    "langchain-core",
+    "langchain-text-splitters",
+    "langchain-openai",
+    "qdrant-client",
+    "fastembed",
+]
+
+# Other providers and LlamaIndex are optional. Install one with: uv sync --extra anthropic
+[project.optional-dependencies]
+anthropic = ["langchain-anthropic"]
+google = ["langchain-google-genai"]
+groq = ["langchain-groq"]
+llamaindex = ["llama-index-core", "llama-index-llms-openai"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio", "httpx", "ruff"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+# FastAPI declares dependencies as Depends(...) defaults.
+ignore = ["B008"]

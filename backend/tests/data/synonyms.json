@@ -1,0 +1,11 @@
+{
+  "cancel": ["contract", "termination"],
+  "cancelling": ["contract", "termination"],
+  "cancellation": ["contract", "termination"],
+  "quit": ["contract", "termination"],
+  "period": ["days"],
+  "shipping": ["delivery"],
+  "refund": ["returns"],
+  "colour": ["color"],
+  "favourite": ["favorite"]
+}

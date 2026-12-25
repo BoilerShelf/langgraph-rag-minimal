@@ -1,0 +1,9 @@
+Fernhill Support Handbook.
+
+Support hours are 9:00 to 17:00 on weekdays. The phone line is closed on public holidays, but the web form is always open.
+
+The first reply to a ticket is sent within 4 working hours. A fault that stops a machine is urgent and is answered within 1 hour.
+
+If a ticket is not solved after 3 days, the support lead takes it over. The customer is told by email who owns the ticket.
+
+Spare parts are kept for 10 years after a machine is sold. A technician visit needs an appointment at least 2 days ahead.
