@@ -17,8 +17,8 @@ jobs:
     env:
       TEST_QDRANT_URL: http://localhost:6333
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
       - run: uv python install 3.12
       # The tests use a fake model and a fake embedder, so no model is downloaded here.
       - run: uv sync --frozen --extra llamaindex
@@ -30,7 +30,7 @@ jobs:
   secrets:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       # gitleaks CLI (pinned image), full history. Free for organisation repositories.
