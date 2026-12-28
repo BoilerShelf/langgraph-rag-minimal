@@ -63,7 +63,11 @@ def collection_prefix() -> str:
 
 @pytest.fixture
 def settings(collection_prefix: str) -> Settings:
+    # _env_file=None and empty keys: a developer's own .env must not change the result.
     return Settings(
+        _env_file=None,
+        model_api_key="",
+        openai_api_key="",
         model_provider="fake",
         model_name="fake-chat",
         qdrant_url=QDRANT_URL,

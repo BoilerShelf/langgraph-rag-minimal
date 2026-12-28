@@ -198,7 +198,7 @@ CORS allows any origin, which is fine for local development. Set `allow_origins`
 
 ## Run without Docker
 
-Needs Python 3.12 or newer, [uv](https://docs.astral.sh/uv/) and Docker for Qdrant.
+Needs Python 3.12 or newer, [uv](https://docs.astral.sh/uv/) and Docker for Qdrant. On an Intel Mac use the Docker quick start instead: `onnxruntime`, which the embedder needs, has no current build for it.
 
 ```bash
 docker compose up -d qdrant          # Qdrant on 127.0.0.1:6335

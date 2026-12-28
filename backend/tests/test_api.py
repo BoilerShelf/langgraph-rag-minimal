@@ -65,7 +65,8 @@ async def test_question_of_1000_characters_is_accepted(client):
     assert events[-1][0] == "end"
 
 
-async def test_openai_without_key_is_400_before_any_stream(app, settings):
+async def test_openai_without_key_is_400_before_any_stream(app, settings, monkeypatch):
+    monkeypatch.delenv("OPENAI_API_KEY", raising=False)
     app.dependency_overrides.pop(get_model)
     app.state.settings = settings.model_copy(update={"model_provider": "openai"})
     async with httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url="http://t") as c:

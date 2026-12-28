@@ -19,7 +19,8 @@ services:
       args:
         EXTRAS: ${EXTRAS:-}
     ports:
-      - "8000:8000"
+      # Loopback only: this API has no login and spends your provider key.
+      - "127.0.0.1:8000:8000"
     env_file:
       - path: ./backend/.env
         required: false
