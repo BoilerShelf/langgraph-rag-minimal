@@ -6,6 +6,8 @@ A self-correcting RAG agent in LangGraph: retrieve, grade what was found, rewrit
 
 You bring the model: add your own API key, or plug in your own LangChain or LlamaIndex model. Without a key the app still starts, and a question returns a clear error that names the variable to set.
 
+Need the full application? See [LangGraph RAG Agent, PostgreSQL Edition](https://www.boilershelf.com/store/rag-starter-kits/langgraph-rag-agent-postgresql-edition?utm_source=github&utm_medium=readme&utm_campaign=langgraph-rag-minimal).
+
 ## Example: LangGraph RAG streamed step by step
 
 A real run with `MODEL_PROVIDER=google_genai` and `gemini-3.5-flash-lite`, asking `What is the notice period for cancelling?`. The citation text is shortened here:
@@ -244,6 +246,18 @@ This is a starter that shows one loop. It answers only from three sample documen
 ## Taking it further
 
 To use this for real you would add: a way to upload and parse your own documents, background ingestion, saved agent state and chat history in a database, and user accounts.
+
+## Free kit or full kit
+
+| | This free kit | [LangGraph RAG Agent, PostgreSQL Edition](https://www.boilershelf.com/store/rag-starter-kits/langgraph-rag-agent-postgresql-edition?utm_source=github&utm_medium=readme&utm_campaign=langgraph-rag-minimal) |
+|---|---|---|
+| Interface | API only | Next.js and TypeScript web app |
+| Your documents | Three sample documents | PDF upload processed by a background worker |
+| Sources | Numbered citations of the retrieved text | Numbered sources with file, page and passage |
+| Chat memory | None | Follow-up questions use earlier turns; state is kept in PostgreSQL |
+| Accounts | None | Pro edition adds accounts, an admin area and voice |
+
+The full kit column comes from its product page. Editions differ.
 
 ## FAQ
 **Does it need an API key?**
